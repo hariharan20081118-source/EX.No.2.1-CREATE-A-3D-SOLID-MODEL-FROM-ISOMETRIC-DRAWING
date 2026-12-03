@@ -47,11 +47,11 @@ dimensions shown in the reference drawing.
 
 14. So finally we conclude our project by extrude it overall by the given mm.
 
-sketch:
+## sketch:
 
 <img width="798" height="676" alt="image" src="https://github.com/user-attachments/assets/88f0d5d9-c658-42f0-8465-c3eaee9057ea" />
 
-output:
+## output:
 
 <img width="761" height="547" alt="image" src="https://github.com/user-attachments/assets/f41cea06-1848-4e8d-bc22-384f4dd5ea4d" />
 
